@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" role="img" aria-label="Every tool call passes the Jicho guard: allow, ask or deny, then the audit record">
+<title>The Jicho guard on every tool call</title>
+<rect width="960" height="220" rx="16" fill="#0A0E17"/>
+<g font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle">
+<g fill="#111927" stroke="#1E2A3D" stroke-width="2">
+<rect x="24" y="70" width="150" height="80" rx="12"/><rect x="214" y="70" width="170" height="80" rx="12"/>
+<rect x="424" y="50" width="170" height="120" rx="12" stroke="#E8A33D"/><rect x="790" y="70" width="146" height="80" rx="12"/></g>
+<g fill="#E8EDF4" font-size="18" font-weight="600"><text x="99" y="106">Lead agent</text><text x="299" y="106">Specialists</text><text x="509" y="88">Guard</text><text x="863" y="106">Audit record</text></g>
+<g fill="#94A3B8" font-size="13"><text x="99" y="128">holds the brief</text><text x="299" y="128">propose a tool call</text><text x="509" y="108">in code, outside</text><text x="509" y="125">the model</text><text x="863" y="128">hash-chained</text></g>
+<g font-size="14" font-weight="700"><text x="702" y="66" fill="#4ADE80">allow</text><text x="702" y="116" fill="#E2A54A">ask a human</text><text x="702" y="166" fill="#F0806A">deny</text></g>
+<g stroke="#94A3B8" stroke-width="2" fill="none"><path d="M174 110H210"/><path d="M384 110H420"/><path d="M594 90L640 61"/><path d="M594 110H640"/><path d="M594 130L640 160"/><path d="M764 61L786 96"/><path d="M764 110H786"/><path d="M764 160L786 124"/></g>
+<text x="480" y="204" fill="#94A3B8" font-size="13">Every call, decision and approval is written to the record, whatever the outcome.</text>
+</g></svg>

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/jichoai/.github/blob/main/SECURITY.md
+    about: Do not open an issue for a vulnerability. Report it privately as described in SECURITY.md.
+  - name: Documentation
+    url: https://docs.jicho.ai
+    about: Guides, team templates and reference.
