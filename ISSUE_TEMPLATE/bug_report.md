@@ -20,7 +20,7 @@ labels: ["bug"]
 ## Environment
 
 - Repository and commit or version:
-- Deployment (laptop, single VM, Proxmox, Jicho Box):
+- Deployment (laptop, single VM, container, air-gapped):
 - Model endpoint (hosted API or local server, model name):
 - OS and Python version:
 

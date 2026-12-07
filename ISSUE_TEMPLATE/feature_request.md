@@ -11,7 +11,7 @@ labels: ["enhancement"]
 
 ## Proposal
 
-<!-- What should change. Name the product (Red, PM, SRE, Fraud, Box, Core) and the component. -->
+<!-- What should change. Name the product (Red, PM, SRE, Labs, Core) and the component. -->
 
 ## Guard and approvals
 
