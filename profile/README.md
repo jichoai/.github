@@ -28,10 +28,10 @@ machine you own, with local models if you want them.
 
 | Team | What it does |
 | --- | --- |
-| **[Jicho Red](https://www.jicho.ai/#redteam)** | An AI red team you can give a real engagement to. A Lead and its specialists plan the test, ask before anything risky, and a Verifier reproduces each finding before it reaches the report. Covers web, network, Active Directory and testing of LLM applications. [Docs](https://docs.jicho.ai/teams/redteam/) |
-| **[Jicho PM](https://www.jicho.ai/#pm)** | A delivery chief of staff for project managers, scrum masters and product owners: specialists and playbooks built around how your people really work. [Docs](https://docs.jicho.ai/teams/pm/) |
-| **[Jicho SRE](https://www.jicho.ai/#sre)** | A site reliability crew that watches, investigates and operates a stack through one narrow, audited gate, with read, act and change tiers. [Docs](https://docs.jicho.ai/teams/sre/) |
-| **[Jicho Labs](https://www.jicho.ai/#training)** | A pentest team and a Kali box for every student. Recorded traffic, shell history and verified findings for review, with a Coach that teaches without touching targets. [Docs](https://docs.jicho.ai/training/student-lab/) |
+| **[Jicho&nbsp;Red](https://www.jicho.ai/#redteam)** | An AI red team you can give a real engagement to. A Lead and its specialists plan the test, ask before anything risky, and a Verifier reproduces each finding before it reaches the report. Covers web, network, Active Directory and testing of LLM applications. [Docs](https://docs.jicho.ai/teams/redteam/) |
+| **[Jicho&nbsp;PM](https://www.jicho.ai/#pm)** | A delivery chief of staff for project managers, scrum masters and product owners: specialists and playbooks built around how your people really work. [Docs](https://docs.jicho.ai/teams/pm/) |
+| **[Jicho&nbsp;SRE](https://www.jicho.ai/#sre)** | A site reliability crew that watches, investigates and operates a stack through one narrow, audited gate, with read, act and change tiers. [Docs](https://docs.jicho.ai/teams/sre/) |
+| **[Jicho&nbsp;Labs](https://www.jicho.ai/#training)** | A pentest team and a Kali box for every student. Recorded traffic, shell history and verified findings for review, with a Coach that teaches without touching targets. [Docs](https://docs.jicho.ai/training/student-lab/) |
 
 Want a team for your own workflow? [Build your own](https://docs.jicho.ai/teams/build-your-own-team/) from a ready template, or [design one with us](https://www.jicho.ai/#services).
 
