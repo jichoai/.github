@@ -3,8 +3,8 @@
 This is the organization-wide default for `jichoai`. A repository's own SECURITY.md (for example
 the one in `jicho-core`, with its threat model) takes precedence.
 
-Jicho's value is its guard: the code that allows, asks or denies every tool call, the gates that
-are the only doors to infrastructure, and the audit trail. Reports against those are the ones we
+Jicho's value is its guard: the code that allows, asks or denies every tool call, and the audit
+trail. Reports against those are the ones we
 most want.
 
 ## Reporting a vulnerability
@@ -14,13 +14,14 @@ Report privately. Do not open an issue, discussion or pull request for a suspect
 - **Organization members:** open a draft security advisory in the affected repository (the
   **Security** tab, then **Advisories**, then **New draft security advisory**), or ask a member of
   `@jichoai/maintainers` to open one, and keep details out of chat channels.
-- **Everyone else:** email waitlist@jicho.ai with the subject line `SECURITY` and we will arrange a
-  private channel. Do not include exploit details in the first message.
+- **Everyone else:** send the [contact form](https://www.jicho.ai/#contact) with **Security report** as
+  the starting point, and we will arrange a private channel. Do not include exploit details in the
+  first message.
 
 Please include:
 
 - the repository and the commit or version
-- the component (for example the guard, a gate, a connector or the web app)
+- the component (for example the guard, the egress check, redaction or the audit trail)
 - the weakness class, with a CWE number if you know it
 - who the attacker is, what they control and what they gain
 - a minimal reproduction: what you did, what you expected and what happened
@@ -32,8 +33,8 @@ fifteen. They are targets, not guarantees.
 
 ## Scope
 
-In scope: a guard decision that can be bypassed, an `ask` that runs without approval, a gate that
-accepts a verb or target it should refuse, an audit record that can be dropped or altered without
+In scope: a guard decision that can be bypassed, an `ask` that runs without approval, an egress
+check that lets a refused address through, an audit record that can be dropped or altered without
 detection, and leaks of secrets or engagement data.
 
 Out of scope: findings in third-party services, social engineering of the team, and denial of
